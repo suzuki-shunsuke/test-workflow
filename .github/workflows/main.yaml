@@ -15,7 +15,7 @@ jobs:
   test:
     uses: $/.github/workflows/test.yaml
     with:
-      aqua_version: v2.66.5
+      aqua_version: v2.66.6
     permissions:
       contents: read
       pull-requests: read
